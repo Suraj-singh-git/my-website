@@ -74,7 +74,7 @@ function HeroSlider({ slides, stats = [] }) {
             <TypeText
               as="h1"
               text={activeSlide.title}
-              className="hero-title mt-5 min-h-[3.1em] px-1 font-display text-[clamp(1.5rem,7.8vw,3.85rem)] text-yellow-200 sm:mt-6 sm:min-h-[2.45em] sm:px-0"
+              className="hero-title mt-5 min-h-[3.1em] px-1 whitespace-pre-line font-display text-[clamp(1.5rem,7.8vw,3.85rem)] text-yellow-200 sm:mt-6 sm:min-h-[2.45em] sm:px-0"
               speed={15}
             />
 

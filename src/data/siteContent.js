@@ -120,7 +120,7 @@ export const projects = [
 export const heroSlides = [
   {
     eyebrow: 'S&D Developers',
-    title: 'Websites that bring more enquiries.',
+    title: 'Websites that bring\nmore enquiries.',
     text: 'Responsive websites and landing pages built to turn visitors into real business leads.',
     image:
       'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80',
